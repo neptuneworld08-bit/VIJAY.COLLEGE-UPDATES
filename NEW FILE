@@ -1,0 +1,182 @@
+neptuneworld08-bit
+vijay.collegeguidemp
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+Files
+Go to file
+t
+T
+Qrcode.jpeg
+Vijay.jpg
+index.html
+vijay.collegeguidemp
+/index.html
+neptuneworld08-bit
+neptuneworld08-bit
+Update index.html
+bc7b058
+ · 
+2 hours ago
+
+Code
+
+Blame
+150 lines (141 loc) · 10 KB
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vijay College Guide MP</title>
+<script src="https://tailwindcss.com"></script>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; }
+  .orange-btn { background: linear-gradient(135deg, #f97316, #ea580c); }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+<header class="bg-slate-950 text-white sticky top-0 z-40 shadow-lg">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <div>
+      <h1 class="text-lg sm:text-xl font-extrabold">Vijay College <span class="text-orange-400">Guide MP</span></h1>
+      <p class="text-xs text-slate-300">विजय कॉलेज गाइड एमपी • BA • BSc • BCom • Foundation</p>
+    </div>
+    <a href="https://wa.me." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-xl">
+      WhatsApp Help
+    </a>
+  </div>
+</header>
+
+<section class="bg-slate-900 text-white py-10 px-4 border-b-4 border-orange-500">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+    <div class="md:col-span-7 space-y-4">
+      <span class="inline-block bg-orange-500/20 border border-orange-400/40 text-orange-300 text-xs font-bold px-3 py-1 rounded-full">
+        DAVV • BU • RDVV • Jiwaji • Vikram • MCBU (NEP 2020)
+      </span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+        MP के सभी कॉलेजों के लिए <span class="text-orange-400">100% Exam-Oriented</span> Smart PDF Notes
+      </h2>
+      <p class="text-slate-300 text-sm sm:text-base">
+        1st Year, 2nd Year और 3rd Year (BA, BSc, BCom & Foundation) के Most Important Topics, Keywords और पिछले 5 वर्षों के Repeated Exam Questions का संपूर्ण संग्रह।
+      </p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="#courses" class="orange-btn text-white font-bold px-6 py-3 rounded-xl text-sm">सभी PDF Notes देखें</a>
+        <a href="https://wa.me." target="_blank" class="bg-slate-800 border border-slate-600 text-white font-semibold px-6 py-3 rounded-xl text-sm">Free Demo मांगें</a>
+      </div>
+    </div>
+    <div class="md:col-span-5 flex justify-center">
+      <div class="bg-slate-800 border-2 border-orange-500 rounded-3xl p-4 max-w-xs w-full text-center shadow-2xl">
+        <img src="Vijay.jpg" alt="Vijay Gujrati" class="w-full h-64 object-cover object-top rounded-2xl bg-slate-700">
+        <h3 class="text-xl font-extrabold mt-3">Vijay Gujrati</h3>
+        <p class="text-xs text-orange-300 font-semibold">Founder & Educator • MP College Specialist</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="max-w-6xl mx-auto px-4 py-10">
+  <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+    <div>
+      <h2 class="text-2xl font-extrabold">Available Exam PDF Notes</h2>
+      <p class="text-slate-600 text-sm">अपना कोर्स चुनें और तुरंत Smart PDF प्राप्त करें</p>
+    </div>
+    <div class="flex flex-wrap gap-2" id="filters">
+      <button onclick="showCategory('All', this)" class="f-btn bg-slate-900 text-white px-3.5 py-1.5 rounded-lg text-xs font-bold">All</button>
+      <button onclick="showCategory('Foundation', this)" class="f-btn bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg text-xs font-bold">Foundation (1st/2nd/3rd)</button>
+      <button onclick="showCategory('BA', this)" class="f-btn bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg text-xs font-bold">BA</button>
+      <button onclick="showCategory('BSc', this)" class="f-btn bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg text-xs font-bold">BSc</button>
+      <button onclick="showCategory('BCom', this)" class="f-btn bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg text-xs font-bold">BCom</button>
+      <button onclick="showCategory('PYQ', this)" class="f-btn bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg text-xs font-bold">PYQ</button>
+    </div>
+  </div>
+  <div id="grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+
+<section class="bg-slate-900 text-white py-10 px-4">
+  <div class="max-w-4xl mx-auto bg-slate-800 border border-slate-700 rounded-3xl p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+    <div class="space-y-3">
+      <span class="bg-emerald-500/20 text-emerald-300 text-xs font-bold px-3 py-1 rounded-full">3 आसान स्टेप्स में PDF पाएं</span>
+      <h3 class="text-xl font-extrabold">Scan करें, Screenshot भेजें और PDF पाएं</h3>
+      <p class="text-sm text-slate-300">1. अपना कोर्स चुनें या सीधे QR Code पर पेमेंट करें।<br>2. पेमेंट का Screenshot लें।<br>3. WhatsApp पर Screenshot और अपने विषय का नाम भेजें।</p>
+      <div class="bg-slate-900 p-3 rounded-xl border border-slate-700 flex items-center justify-between">
+        <div>
+          <p class="text-[11px] text-slate-400">UPI ID:</p>
+          <p class="text-sm font-bold text-orange-400">vijaygujrati4321@okhdfcbank</p>
+        </div>
+        <button onclick="copyUpi()" class="bg-slate-700 px-3 py-1.5 rounded-lg text-xs font-bold">Copy</button>
+      </div>
+    </div>
+    <div class="bg-white text-slate-900 p-4 rounded-2xl text-center max-w-xs mx-auto w-full">
+      <p class="font-extrabold text-sm mb-2">Scan & Pay (Vijay Gujrati)</p>
+      <img src="Qrcode.jpeg" alt="QR Code" class="w-48 h-48 mx-auto object-contain border rounded-xl">
+      <p class="text-xs text-slate-500 mt-2">PhonePe • Google Pay • Paytm</p>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-slate-950 text-slate-400 text-center py-6 text-xs">
+  <p class="text-white font-bold text-sm">Vijay College Guide MP (विजय कॉलेज गाइड एमपी)</p>
+  <p class="mt-1">WhatsApp: <a href="https://wa.me" class="text-emerald-400 font-bold">+91 79875 52556</a></p>
+</footer>
+
+<div id="modal" class="fixed inset-0 bg-black/75 hidden items-center justify-center p-4 z-50">
+  <div class="bg-white rounded-3xl max-w-sm w-full p-6 text-center relative">
+    <button onclick="closeModal()" class="absolute top-3 right-4 text-slate-500 font-bold text-xl">×</button>
+    <h3 id="mTitle" class="font-extrabold text-base text-slate-900 mt-2"></h3>
+    <p id="mPrice" class="text-2xl font-extrabold text-orange-600 my-1"></p>
+    <img src="Qrcode.jpeg" alt="QR" class="w-44 h-44 mx-auto my-3 border rounded-xl object-contain">
+    <p class="text-xs font-bold text-slate-700 mb-3">UPI: vijaygujrati4321@okhdfcbank</p>
+    <a id="mWa" href="#" target="_blank" class="block w-full bg-emerald-600 text-white font-bold py-3 rounded-xl text-sm">Send Screenshot on WhatsApp</a>
+  </div>
+</div>
+
+<script>
+const data = [
+  { cat: "Foundation", tag: "1st Year", title: "1st Year Foundation Course (Hindi, English, Yoga, Environmental) PDF", uni: "All MP Colleges (BA/BSc/BCom)", price: "₹49", old: "₹149" },
+  { cat: "Foundation", tag: "2nd Year", title: "2nd Year Foundation Course (Hindi, English, Entrepreneurship, Women Emp.) PDF", uni: "All MP Colleges (BA/BSc/BCom)", price: "₹49", old: "₹149" },
+  { cat: "Foundation", tag: "3rd Year", title: "3rd Year Foundation Course (Hindi, English, Personality Dev., Digital) PDF", uni: "All MP Colleges (BA/BSc/BCom)", price: "₹49", old: "₹149" },
+  { cat: "BA", tag: "BA All Years", title: "BA All Subjects Important Topics & Exam Keywords PDF", uni: "DAVV • BU • RDVV • Jiwaji • Vikram", price: "₹99", old: "₹299" },
+  { cat: "BSc", tag: "BSc All Years", title: "BSc (Maths / Bio) Major & Minor Subjects Important Questions PDF", uni: "All MP Universities (NEP 2020)", price: "₹99", old: "₹299" },
+  { cat: "BCom", tag: "BCom All Years", title: "BCom All Subjects Exam Booster & Scoring Keywords PDF", uni: "All MP Universities (NEP 2020)", price: "₹99", old: "₹299" },
+  { cat: "PYQ", tag: "5 Years PYQ", title: "Last 5 Years Solved Previous Year Papers (PYQ) Bundle", uni: "BA • BSc • BCom (1st, 2nd, 3rd Year)", price: "₹79", old: "₹199" }
+];
+
+function showCategory(cat, btn) {
+  if (btn) {
+    document.querySelectorAll('.f-btn').forEach(b => b.className = "f-btn bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg text-xs font-bold");
+    btn.className = "f-btn bg-slate-900 text-white px-3.5 py-1.5 rounded-lg text-xs font-bold";
+  }
+  const list = cat === 'All' ? data : data.filter(x => x.cat === cat);
+  document.getElementById('grid').innerHTML = list.map(i => `
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+      <div>
+        <span class="bg-orange-100 text-orange-700 text-xs font-bold px-2.5 py-1 rounded-full">${i.tag}</span>
+        <h3 class="text-base font-extrabold mt-3">${i.title}</h3>
+        <p class="text-xs text-slate-500 mt-1">${i.uni}</p>
+        <p class="text-xs text-emerald-600 font-semibold mt-3">✓ 100% Exam Repeated Keywords & Topics</p>
+      </div>
+      <div class="mt-5 pt-3 border-t flex items-center justify-between">
+        <div><span class="text-xs text-slate-400 line-through">${i.old}</span><p class="text-xl font-extrabold">${i.price}</p></div>
+        <button onclick="openModal('${i.title}', '${i.price}')" class="orange-btn text-white font-bold text-xs px-4 py-2.5 rounded-xl">Get PDF →</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function openModal(t, p) {
+  document.getElementById('mTitle').innerText = t;
+  document.getElementById('mPrice').innerText = p;
+  document.getElementById('mWa').href = "https://wa.me" + encodeURIComponent("Hello Vijay Sir, maine " + t + " (" + p + ") ka payment kar diya hai. Yeh raha screenshot:");
+  document.getElementById('modal').classList.remove('hidden');
+  document.getElementById('modal').classList.add('flex');
+}
+function closeModal() { document.getElementById('modal').classList.add('hidden'); }
